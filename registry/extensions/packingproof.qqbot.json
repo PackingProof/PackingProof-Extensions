@@ -99,6 +99,66 @@
         "downloads": {
           "gitee": {
             "provider": "gitee",
+            "url": "https://gitee.com/PackingProof/PackingProof-QQBot/releases/download/v0.0.16/packingproof.qqbot-0.0.16.ppext"
+          },
+          "github": {
+            "provider": "github",
+            "url": "https://github.com/PackingProof/PackingProof-QQBot/releases/download/v0.0.16/packingproof.qqbot-0.0.16.ppext"
+          }
+        },
+        "extensionId": "packingproof.qqbot",
+        "publishedAt": "2026-12-21T01:32:57+08:00",
+        "schemaVersion": 1,
+        "sha256": "d3491485643c404a6033ebb122ebe9e4ce64911a6fc07874aba6c86d8676882e",
+        "size": 1374014,
+        "source": {
+          "commit": "658fd3bc5e948e32097a7333487c33392b252ea5",
+          "tag": "v0.0.16"
+        },
+        "version": "0.0.16"
+      },
+      "status": "available"
+    },
+    {
+      "advisory": null,
+      "release": {
+        "access": {
+          "packingProofCapabilities": [],
+          "packingProofPermissions": [
+            "recordings.search",
+            "recordings.download",
+            "recordings.delivery"
+          ],
+          "systemAccess": [
+            {
+              "id": "network",
+              "reason": "连接 QQ 官方接口与用户配置的 PackingProof 主机"
+            },
+            {
+              "id": "filesystem.read",
+              "reason": "读取 QQBot 本机配置、加密凭据和运行状态"
+            },
+            {
+              "id": "filesystem.write",
+              "reason": "保存本机配置、加密凭据、日志和待发送的临时录像"
+            },
+            {
+              "id": "other",
+              "reason": "用户启用开机自动启动时写入当前 Windows 用户的启动项"
+            }
+          ]
+        },
+        "compatibility": {
+          "minPackingProofVersion": "0.0.86",
+          "platforms": {
+            "windows": [
+              "x64"
+            ]
+          }
+        },
+        "downloads": {
+          "gitee": {
+            "provider": "gitee",
             "url": "https://gitee.com/PackingProof/PackingProof-QQBot/releases/download/v0.0.13/packingproof.qqbot-0.0.13.ppext"
           },
           "github": {

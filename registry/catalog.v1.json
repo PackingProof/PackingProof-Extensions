@@ -106,9 +106,9 @@
     },
     {
       "details": "extensions/packingproof.qqbot.json",
-      "detailsSha256": "64d9f4b605d6e66ecf6989ff67bb6672722db800d1d08ca8a08a77f17abdc655",
+      "detailsSha256": "219276af9f3799779a0f87a094be44b85622ee353d53bc3363319f852b4d5c9b",
       "id": "packingproof.qqbot",
-      "latestVersion": "0.0.13",
+      "latestVersion": "0.0.16",
       "name": "QQ 机器人",
       "publisher": {
         "displayName": "PackingProof",
@@ -124,6 +124,6 @@
     }
   ],
   "schemaVersion": 1,
-  "sourceDigest": "7cc9272d99c0769e8d1a181b4a6d69dbf8b64fad2627e33b0ec415b83672817c",
-  "updatedAt": "2026-10-31T15:15:18+08:00"
+  "sourceDigest": "f8314abeb3909d463e408ef21dd46e09e78eb72a8a2421b2766fdd7585b6146d",
+  "updatedAt": "2026-12-21T01:32:57+08:00"
 }
